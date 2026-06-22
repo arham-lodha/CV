@@ -1,0 +1,6 @@
+# Typst cache
+.typst/
+
+# OS files
+.DS_Store
+Thumbs.db
